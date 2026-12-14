@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 904 430" width="100%" style="max-width:904px;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;background:#fafafa;">
+  <defs>
+    <marker id="ar-slate" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto">
+      <path d="M0,0 L9,4.5 L0,9 z" fill="#41525E"/>
+    </marker>
+    <marker id="ar-indigo" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto">
+      <path d="M0,0 L9,4.5 L0,9 z" fill="#5B6BB5"/>
+    </marker>
+  </defs>
+
+  <text x="452" y="34" text-anchor="middle" font-size="19" font-weight="700" fill="#2b3640">Small jobs, shared files, one coordinator</text>
+
+  <rect x="452" y="76" width="170" height="268" rx="12" fill="none" stroke="#5B6BB5" stroke-width="1.2" stroke-dasharray="5 4"/>
+  <text x="537" y="67" text-anchor="middle" font-size="11" font-weight="600" fill="#5B6BB5">at the same time</text>
+
+  <g fill="#ffffff" stroke="#41525E" stroke-width="1.6">
+    <rect x="20" y="178" width="92" height="64" rx="10"/>
+    <rect x="150" y="178" width="100" height="64" rx="10"/>
+    <rect x="288" y="178" width="124" height="64" rx="10"/>
+    <rect x="662" y="178" width="104" height="64" rx="10"/>
+    <rect x="804" y="178" width="80" height="64" rx="10"/>
+  </g>
+  <g text-anchor="middle" font-size="13" font-weight="700" fill="#2b3640">
+    <text x="66" y="206">Brief</text>
+    <text x="200" y="206">Facts</text>
+    <text x="350" y="206">Spec</text>
+    <text x="714" y="206">Review</text>
+    <text x="844" y="206">Fixes</text>
+  </g>
+  <g text-anchor="middle" font-size="10.5" fill="#76828c">
+    <text x="66" y="224">from a person</text>
+    <text x="200" y="224">research agent</text>
+    <text x="350" y="224">and frozen files</text>
+    <text x="714" y="224">read-only agent</text>
+    <text x="844" y="224">other agents</text>
+  </g>
+
+  <g fill="#EEEEFB" stroke="#5B6BB5" stroke-width="1.6">
+    <rect x="462" y="90" width="150" height="60" rx="10"/>
+    <rect x="462" y="180" width="150" height="60" rx="10"/>
+    <rect x="462" y="270" width="150" height="60" rx="10"/>
+  </g>
+  <g text-anchor="middle" font-size="13" font-weight="700" fill="#4a59a3">
+    <text x="537" y="114">Modeller</text>
+    <text x="537" y="204">Builder</text>
+    <text x="537" y="294">Writer</text>
+  </g>
+  <g text-anchor="middle" font-size="10.5" fill="#4a59a3">
+    <text x="537" y="132">the 3D model</text>
+    <text x="537" y="222">the page code</text>
+    <text x="537" y="312">the text, 8 languages</text>
+  </g>
+
+  <g fill="none" stroke="#41525E" stroke-width="2">
+    <path d="M112,210 H144" marker-end="url(#ar-slate)"/>
+    <path d="M250,210 H282" marker-end="url(#ar-slate)"/>
+    <path d="M766,210 H798" marker-end="url(#ar-slate)"/>
+  </g>
+  <g fill="none" stroke="#5B6BB5" stroke-width="2">
+    <path d="M412,210 H456" marker-end="url(#ar-indigo)"/>
+    <path d="M437,210 V120 H456" marker-end="url(#ar-indigo)"/>
+    <path d="M437,210 V300 H456" marker-end="url(#ar-indigo)"/>
+    <path d="M612,210 H656" marker-end="url(#ar-indigo)"/>
+    <path d="M612,120 H637 V210"/>
+    <path d="M612,300 H637 V210"/>
+  </g>
+
+  <g font-size="10.5" fill="#41525E" text-anchor="middle">
+    <text x="131" y="168">claims</text>
+    <text x="266" y="168">safe numbers</text>
+    <text x="785" y="168">findings</text>
+  </g>
+  <g font-size="10.5" fill="#5B6BB5">
+    <text x="430" y="160" text-anchor="end">frozen files</text>
+    <text x="644" y="160" text-anchor="start">three branches</text>
+  </g>
+
+  <rect x="20" y="372" width="864" height="40" rx="10" fill="#ECF0F2" stroke="#41525E" stroke-width="1.6"/>
+  <text x="452" y="397" text-anchor="middle" font-size="12.5" fill="#2b3640"><tspan font-weight="700">Coordinator:</tspan> one session that starts every agent, reads short reports, and never reads the code</text>
+</svg>
