@@ -87,7 +87,7 @@ So the coordinator delegates the reading as well as the writing:
 - Work is handed over as file paths, never as pasted content.
 - Screenshots are reviewed as one contact sheet per device, opened once.
 
-![A contact sheet of the first engine: six screenshots in a grid, one for each chapter, from the fan to the reverser.](/images/long-running-agent-pipeline/contact-sheet.webp){: width="1800" height="798" loading="lazy"}
+![A contact sheet of the first engine: six screenshots in a grid, one for each chapter, from the fan to the reverser.](/images/long-running-agent-pipeline/contact-sheet.webp){: width="1600" height="710" loading="lazy"}
 
 Here is the first engine in all six chapters, as a single image in the coordinator's context instead of six. Problems are easy to spot at this size, and three fixes followed within forty minutes: the fan became the centre of the first view, the camera turned to face it, and the labels stopped running off the screen on a phone.
 
