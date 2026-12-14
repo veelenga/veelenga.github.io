@@ -23,7 +23,7 @@ wide: true
 {% include project_entry
   ref='https://whatmakesittick.github.io/uk/'
   name='What Makes It Tick'
-  post='/how-to-build-a-long-running-agent-pipeline/'
+  post='/long-running-agent-pipeline-lessons/'
   eager=true
   description='Interactive 3D explainers of how things work'
   sup='Each explainer takes a machine or a natural phenomenon apart, slows it down and lets the reader turn it around while the text walks through how it works. Engines, microscopes, gliders, oil rigs and more, in eight languages.'

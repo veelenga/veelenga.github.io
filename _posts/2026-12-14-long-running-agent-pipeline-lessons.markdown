@@ -1,9 +1,9 @@
 ---
-title: "How to build a long-running agent pipeline"
-image: /images/og/how-to-build-a-long-running-agent-pipeline.png
-description: "Five rules for an agent pipeline that runs for hours: a facts file, a frozen contract, file ownership, a lean coordinator and a read-only reviewer."
+title: "Long-running agent pipelines: five lessons from a real build"
+image: /images/og/long-running-agent-pipeline-lessons.png
+description: "Five lessons from a multi-agent pipeline that runs for hours: a facts file, a frozen contract, parallel subagents, a lean orchestrator and a read-only reviewer."
 date: 2026-12-14T10:00:00+01:00
-excerpt: "A single agent session handles minutes of work. Hours of work need a coordinator, parallel subagents and a few rules about what they share. Five rules, shown on a real build: a 3D jet engine that starts as a grey box."
+excerpt: "A single agent session handles minutes of work. Hours of work need an orchestrator, parallel subagents and a few agreements about what they share. Five lessons from one real multi-agent build: a 3D jet engine that starts as a grey box."
 tags:
   - ai
   - system-design
@@ -12,11 +12,11 @@ published: true
 
 A single agent session handles a task that takes minutes. Stretch the task to hours and the session degrades in three familiar ways: the context window fills up and early instructions fade, the work runs serially because one session does everything, and the model starts filling gaps with hallucinated facts.
 
-The usual answer is an orchestrated pipeline, where one coordinator session hands narrow jobs to subagents that each start with a fresh context. Whether that works depends less on the prompts than on what the agents share. Below are five rules for that, each shown on one real build.
+The usual answer is a multi-agent pipeline, where one coordinator session, the orchestrator, hands narrow jobs to subagents that each start with a fresh context. Whether that works depends less on the prompts than on what the agents share. This post walks through one long-running pipeline of that kind, and the five lessons it taught us.
 
-![The same page at four moments of one build: a grey box after 45 minutes, the first real engine after 1 hour 28 minutes, a fixed camera after 2 hours 9 minutes, and the finished engine, cut open with air streaming through it, after 5 hours.](/images/long-running-agent-pipeline/progress.webp){: width="1600" height="350"}
+![The same 3D scene at four moments of one build: a grey box after 45 minutes, the first real engine after 1 hour 28 minutes, a fixed camera after 2 hours 9 minutes, and the finished engine, cut open with air streaming through it, after 5 hours.](/images/long-running-agent-pipeline/progress.webp){: width="1600" height="350"}
 
-## The example: a jet engine explainer
+## The build: a jet engine explainer
 
 [What makes it tick](https://whatmakesittick.github.io/) is a site of interactive 3D explainers, and one of them shows [how the biggest airliner engine makes its thrust](https://whatmakesittick.github.io/ge9x-turbofan/).
 
@@ -30,11 +30,11 @@ That makes three kinds of work: a 3D model, the code that runs it, and a lot of 
 
 The pipeline itself is small: one markdown file with nine steps for the coordinator, and one prompt file per role. The engine went from a grey box to its finished look in about five hours, and every time mentioned below comes from the commit history of that build.
 
-## Rule 1: collect the facts first
+## Lesson 1: collect the facts first
 
 Models state numbers with the same confidence whether or not they are right. In a long run a hallucinated number is expensive, because it gets copied into the code, the text and every translation before anyone looks.
 
-So the first subagent is a researcher that has web search and is told not to touch the repository. Its only output is a facts sheet, where every fact has a source and a label: confirmed, approximate, disputed or unverified. Its prompt says that an unverified number is "never guessed", and the writer's prompt allows only numbers that come from that sheet.
+So the first subagent in this pipeline is a researcher that has web search and is told not to touch the repository. Its only output is a facts sheet, where every fact has a source and a label: confirmed, approximate, disputed or unverified. Its prompt says that an unverified number is "never guessed", and the writer's prompt allows only numbers that come from that sheet.
 
 For the engine, the main numbers then became the first file of code:
 
@@ -48,7 +48,7 @@ export const LPT_STAGES = 6;
 
 The 3D fan counts its blades from this file, and the text says "16 big blades" and "squeezes it 27 to 1" to match. No agent had to recall a number from its weights.
 
-## Rule 2: fix what the agents share
+## Lesson 2: fix what the agents share
 
 Parallel subagents are what make a long run shorter. They are also where it usually falls apart, because each one invents its own names and interfaces, and the merge at the end turns into a rewrite.
 
@@ -60,7 +60,7 @@ One of the frozen files is a placeholder implementation of that interface. It is
 
 This is the page 45 minutes into the build. The engine is a grey box and the person next to it is an orange one, but everything around them is real: the labels, the timeline, the live numbers and the text.
 
-## Rule 3: one owner per file
+## Lesson 3: one owner per file
 
 With the contract frozen, three subagents run at the same time:
 
@@ -76,7 +76,7 @@ Swapping in the real engine is just as small: the factory function points at the
 
 This is the first real engine, 1 hour 28 minutes in. It works, but it is not good yet: the engine sits small in the frame, and the camera does not face the fan, which is what this chapter is about.
 
-## Rule 4: keep the coordinator small
+## Lesson 4: keep the coordinator small
 
 The coordinator session lives for the whole run, which makes its context window the scarcest resource in the pipeline. Every file it opens and every log it sees stays there, and once the window fills up it starts losing track of the plan.
 
@@ -91,7 +91,7 @@ So the coordinator delegates the reading as well as the writing:
 
 Here is the first engine in all six chapters, as a single image in the coordinator's context instead of six. Problems are easy to spot at this size, and three fixes followed within forty minutes: the fan became the centre of the first view, the camera turned to face it, and the labels stopped running off the screen on a phone.
 
-## Rule 5: the reviewer only reports
+## Lesson 5: the reviewer only reports
 
 An agent that reviews and fixes in the same pass leaves no trace. Problems disappear silently, and nobody can tell what was wrong or whether the fix was right.
 
@@ -99,11 +99,19 @@ So the reviewer is a separate subagent with a read-only brief. It starts with a 
 
 For the engine, the review ran while the model was still a box, and it led to two code fixes and a revised text in all eight languages.
 
-## Why this works
+## What carries over
 
-All five rules do the same thing: they move state out of context windows and into files. The facts, the contract, the ownership lists, the progress reports and the review findings all live on disk, where any agent can read them and none can quietly drift away from them.
+None of this is specific to jet engines. Read as hints for any long-running agent workflow, the five lessons are:
 
-That is what lets every subagent start cold, with a prompt and a few file paths, do one narrow job and exit. The run as a whole is long, but no single context is.
+1. **Ground the run in a facts file.** Research first, and let later agents take facts only from that file.
+2. **Freeze the shared contract before fanning out.** Names, interfaces and a placeholder implementation, committed and off limits.
+3. **Give every file one owner.** One worktree, one branch and one list of owned files per subagent.
+4. **Protect the orchestrator's context.** Short reports and file paths go in, and nothing else.
+5. **Separate finding from fixing.** A read-only reviewer writes the findings, and other agents act on them.
+
+What they have in common is that state moves out of context windows and into files, where any agent can read it and none can quietly drift away from it. That is what lets every subagent start cold, with a prompt and a few file paths, do one narrow job and exit. The run as a whole is long, but no single context is.
+
+These lessons come from one pipeline, so they are a starting point and not a law.
 
 ## What it costs
 
