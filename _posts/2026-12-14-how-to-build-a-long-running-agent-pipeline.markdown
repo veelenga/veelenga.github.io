@@ -14,7 +14,7 @@ A single agent session handles a task that takes minutes. Stretch the task to ho
 
 The usual answer is an orchestrated pipeline, where one coordinator session hands narrow jobs to subagents that each start with a fresh context. Whether that works depends less on the prompts than on what the agents share. Below are five rules for that, each shown on one real build.
 
-![The same page at four moments of one build: a grey box after 45 minutes, the first real engine after 1 hour 28 minutes, a fixed camera after 2 hours 9 minutes, and the finished engine, cut open in a dark test hall with air streaming through it, after 5 hours.](/images/long-running-agent-pipeline/progress.webp){: width="1600" height="350"}
+![The same page at four moments of one build: a grey box after 45 minutes, the first real engine after 1 hour 28 minutes, a fixed camera after 2 hours 9 minutes, and the finished engine, cut open with air streaming through it, after 5 hours.](/images/long-running-agent-pipeline/progress.webp){: width="1600" height="350"}
 
 ## The example: a jet engine explainer
 
