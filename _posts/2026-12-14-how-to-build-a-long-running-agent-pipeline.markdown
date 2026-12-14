@@ -111,7 +111,7 @@ That is what lets every subagent start cold, with a prompt and a few file paths,
 - **Frozen files are hard to change.** Changing one in the middle of a run sends every subagent back through its tests.
 - **The first result is not the final one.** The real engine appeared after an hour and a half, and it took until the five-hour mark to reach its finished look. The time in between went into detail: a gearbox, pipes, coloured shafts, streams of air, and text rewritten to match.
 
-![The cutaway view of the engine twice: the first version after 1 hour 28 minutes with plain orange parts, and the finished version after 5 hours with coloured shafts, air streams, a gearbox and a starter.](/images/long-running-agent-pipeline/polish.webp){: width="1600" height="515" loading="lazy"}
+![The cutaway view of the engine twice: the first version after 1 hour 28 minutes with plain orange parts, and the finished version after 5 hours with coloured shafts, air streams, a gearbox and a starter.](/images/long-running-agent-pipeline/polish.webp){: width="1600" height="639" loading="lazy"}
 
 ## Wrap-up
 
