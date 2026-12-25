@@ -60,6 +60,7 @@ F_{air} = \tfrac{1}{2}\rho\, C_dA\, v^2, \qquad P_{air} = \tfrac{1}{2}\rho\, C_d
 $$
 
 ![Left: power needed on a flat road rises steeply with speed, 200 W gives 33.5 km/h and 400 W gives 43.1 km/h. Right: air takes 89 % of the resistance on the flat, 33 % at a 3 % gradient and 12 % at 6 %.](/images/how-to-take-a-strava-kom/air.svg){: width="900" height="474" loading="lazy"}
+{: .wide-chart tabindex="0"}
 
 On the flat, going from 200 W to 400 W raises the speed from 33.5 to 43.1 km/h. That is twice the power for 29% more speed, and almost all of the difference goes into the air.
 
@@ -82,6 +83,7 @@ where $$F$$ is the total resistance. On the flat at 40 km/h this gives a handy r
 BikeRadar [measured common upgrades in a wind tunnel](https://www.bikeradar.com/features/tech/best-value-aero-upgrades). Converted from watts into drag area and put through our model, they look like this:
 
 ![Seconds saved on 2 km at 350 W, flat road and 6 % climb. Riding 1 m behind another rider: 13.4 and 7.9. Forearms level on the hoods: 6.2 and 3.8. Aero wheels: 2.8 and 1.7. Aero helmet: 2.1 and 1.3. Skinsuit: 1.0 and 0.6. Narrow bars: 0.7 and 0.4. Aero socks: 0.1 and 0.1.](/images/how-to-take-a-strava-kom/aero-gains.svg){: width="900" height="516" loading="lazy"}
+{: .wide-chart tabindex="0"}
 
 The best upgrade is free. Bending the elbows until the forearms are level saves more than aero wheels, an aero helmet and narrow bars combined. Only following another rider beats it: [simulations by Blocken and colleagues](https://wi-fi.cs.pub.ro/~dniculescu/altele/bicla/2013_CAF_BB_TD_EK_JC_PH_Preprint.pdf) put the drag 21% lower at a gap of one metre.
 
@@ -100,6 +102,7 @@ F = \tfrac{1}{2}\rho\, C_dA \sqrt{(v + w\cos\theta)^2 + (w\sin\theta)^2}\;(v + w
 $$
 
 ![Polar chart of speed at 350 W by wind direction. No wind: 41.1 km/h. A 4 m/s wind gives 32.5 km/h as a headwind, 40.3 as a crosswind and 50.8 as a tailwind.](/images/how-to-take-a-strava-kom/wind.svg){: width="900" height="600" loading="lazy"}
+{: .wide-chart tabindex="0"}
 
 A 4 m/s tailwind, a gentle breeze, lifts the speed at 350 W from 41.1 to 50.8 km/h. No equipment comes close, which makes the weather forecast the best tool for a KOM.
 
@@ -118,6 +121,7 @@ $$
 Here $$p$$ is the pressure, $$T$$ the temperature, $$e$$ the pressure of water vapour, and $$R_d$$ and $$R_v$$ the gas constants of dry air and vapour. Humid air feels heavy, but it is lighter than dry air, because a water molecule weighs less than the nitrogen or oxygen it replaces.
 
 ![Left: seconds on a flat 2 km. Air 20 °C warmer saves 4.2, pressure 40 hPa lower saves 2.2, humidity from 0 to 100 % saves 0.5, a damp road saves 1.2 and a film of water costs 2.8. Right: rain without wind loses about 2 seconds more with every corner, rain with a 2 m/s tailwind stays ahead of a dry calm day until about nine corners.](/images/how-to-take-a-strava-kom/rain.svg){: width="900" height="476" loading="lazy"}
+{: .wide-chart tabindex="0"}
 
 The effect of humidity is real but tiny: half a second over 2 km between completely dry and fully saturated air. Pressure does more, but it takes a big swing. A drop of 10 hPa saves about 0.6 seconds. It also has the wrong timing: pressure is [lowest while the front passes and rises afterwards](https://en.wikipedia.org/wiki/Cold_front), and the air behind the front is cooler and denser. A ride *after* the rain gets little help from the air.
 
@@ -142,6 +146,7 @@ $$
 It is not free for the legs, though. Sprinting up to speed drains the same battery that the segment needs.
 
 ![Seconds saved against entry speed. On a flat 500 m the best entry is 46 km/h, on 2 km it is 42 km/h, and beyond that the gain falls. Speed gained on a descent keeps helping.](/images/how-to-take-a-strava-kom/run-up.svg){: width="900" height="492" loading="lazy"}
+{: .wide-chart tabindex="0"}
 
 Both curves have a peak. On a flat 500 m segment the best entry speed for our rider is about 46 km/h, worth 2.3 seconds over rolling in at 28 km/h. On 2 km it is about 42 km/h, worth 1.6 seconds. Past the peak every extra km/h costs more than it returns.
 
@@ -162,6 +167,7 @@ On the flat, resistance climbs steeply with speed, so the fraction is small: 10%
 So a joule is worth about twice as much uphill. Letting an optimiser loose on the example segment turns that into a plan:
 
 ![Power, speed and remaining reserve over the segment. The optimised plan holds 300 W on the flat, peaks at 715 W at the foot of the climb and fades to 317 W at the line. It finishes in 3:17.7 against 3:32.0 at constant power.](/images/how-to-take-a-strava-kom/pacing.svg){: width="900" height="608" loading="lazy"}
+{: .wide-chart tabindex="0"}
 
 The plan has three parts:
 
@@ -184,6 +190,7 @@ $$
 Grip $$a_{lat}$$ is given by the tyres and the road. The radius $$R$$ is a choice. Starting wide, touching the inside at the middle of the turn (the *apex*) and drifting wide again draws the largest circle that fits a turn of angle $$\varphi$$ between the radii $$r_{in}$$ and $$r_{out}$$.
 
 ![Scale drawing of a 90 degree corner in one 3.5 m lane. Following the middle of the lane gives a radius of 7.8 m and 22 km/h. The outside, apex, outside line gives 15.0 m and 31 km/h, and saves 1.8 seconds.](/images/how-to-take-a-strava-kom/corner.svg){: width="900" height="580" loading="lazy"}
+{: .wide-chart tabindex="0"}
 
 Inside a single lane the radius almost doubles, and the corner speed goes from 22 to 31 km/h at the same lean. That saves 1.8 seconds per corner. Half of it appears *after* the corner, because there is less speed to rebuild.
 

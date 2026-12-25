@@ -437,6 +437,31 @@ img {
   margin: 1.5rem auto;
 }
 
+/* Wide charts keep a readable size on small screens and scroll sideways */
+@media (max-width: 700px) {
+  .post__content .wide-chart {
+    overflow-x: auto;
+    overflow-y: hidden;
+    margin: 1.5rem 0;
+  }
+
+  .post__content .wide-chart img {
+    width: 680px;
+    max-width: none;
+    margin: 0;
+  }
+
+  .post__content .wide-chart::after {
+    content: "Swipe to see the whole chart";
+    position: sticky;
+    left: 0;
+    display: block;
+    width: 100%;
+    font-size: 0.8rem;
+    color: var(--color-text-muted);
+  }
+}
+
 /* Long formulas scroll inside their own box on small screens */
 .post__content .katex-display {
   overflow-x: auto;
