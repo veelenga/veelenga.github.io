@@ -24,8 +24,8 @@
 <text x="560.0" y="306.0" font-size="17" fill="#2b3640" text-anchor="start" font-weight="700">1.8 s saved in one corner</text>
 <text x="560.0" y="330.0" font-size="13" fill="#2b3640" text-anchor="start" font-weight="400">Counted over the whole approach and exit:</text>
 <text x="560.0" y="348.0" font-size="13" fill="#2b3640" text-anchor="start" font-weight="400">braking from 40 km/h at 0.4 g, then 500 W</text>
-<text x="560.0" y="366.0" font-size="13" fill="#2b3640" text-anchor="start" font-weight="400">back up to speed. Half of the gain comes</text>
-<text x="560.0" y="384.0" font-size="13" fill="#2b3640" text-anchor="start" font-weight="400">after the corner, from not accelerating again.</text>
+<text x="560.0" y="366.0" font-size="13" fill="#2b3640" text-anchor="start" font-weight="400">back up to speed. The gain comes after the</text>
+<text x="560.0" y="384.0" font-size="13" fill="#2b3640" text-anchor="start" font-weight="400">corner, where there is less speed to rebuild.</text>
 <text x="560.0" y="430.0" font-size="12" fill="#66727c" text-anchor="start" font-weight="400">Both lines keep 0.5 m from the lane edges</text>
 <text x="560.0" y="447.0" font-size="12" fill="#66727c" text-anchor="start" font-weight="400">and never cross the centre line.</text>
 </svg>

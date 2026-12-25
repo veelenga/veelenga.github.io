@@ -47,7 +47,9 @@ $$
 
 Both numbers can be estimated from two all-out efforts of different length, because total work grows linearly with time: $$P t = W' + CP \cdot t$$. A rider who holds 411 W for 3 minutes and 328 W for 12 minutes has a CP of about 300 W and a W′ of about 20 kJ.
 
-That is our example rider for the rest of the post: CP 300 W, W′ 20 kJ, 83 kg together with the bike. The rider is made up, but the numbers are ordinary for a trained amateur.
+The model needs one more limit, because nobody can sprint on the last drops of the battery. The [highest power still available](https://pmc.ncbi.nlm.nih.gov/articles/PMC7552657/) falls as the battery drains: we set it to 900 W when full and let it slide down to CP when empty. This is also why a steady effort ends with a little of W′ unused.
+
+That is our example rider for the rest of the post: CP 300 W, W′ 20 kJ, a 900 W sprint, 83 kg together with the bike. The rider is made up, but the numbers are ordinary for a trained amateur.
 
 ## Air, the main opponent
 
@@ -125,13 +127,13 @@ Here $$p$$ is the pressure, $$T$$ the temperature, $$e$$ the pressure of water v
 
 The effect of humidity is real but tiny: half a second over 2 km between completely dry and fully saturated air. Pressure does more, but it takes a big swing. A drop of 10 hPa saves about 0.6 seconds. It also has the wrong timing: pressure is [lowest while the front passes and rises afterwards](https://en.wikipedia.org/wiki/Cold_front), and the air behind the front is cooler and denser. A ride *after* the rain gets little help from the air.
 
-The second suspect is the road itself, and here the feeling has some support. Norwegian researchers [rode an instrumented bicycle over wet and dry asphalt](https://www.readkong.com/page/cold-regions-science-and-technology-ntnu-open-3214972) and measured about 17% *less* rolling resistance on the wet surface. Their explanation is that water acts as a lubricant and reduces the tiny slips under the tyre. In our model that is worth 1.2 seconds over 2 km.
+The second suspect is the road itself, and here the feeling has some support. Norwegian researchers [rode an instrumented bicycle over wet and dry asphalt](https://www.readkong.com/page/cold-regions-science-and-technology-ntnu-open-3214972) and measured *less* rolling resistance on the wet surface: a median coefficient of 0.010 against 0.012 on the dry one, or about a sixth less. Their explanation is that water acts as a lubricant and reduces the tiny slips under the tyre. In our model that is worth 1.2 seconds over 2 km.
 
 Two cautions apply. The test used studded winter tyres near 0 °C, so the number may not carry over to a slick road tyre in summer. And it holds for a damp road, not a flooded one: with car tyres, a film of water [raised rolling resistance by up to 40%](http://www.hpwizard.com/rolling-resistance-vs-road-wetness.pdf), because the tyre has to push the water aside.
 
 The third suspect is the rider. Rain cools, and a cooler body can hold more power: in 30-minute time trials, elite cyclists produced [6.5% less at 32 °C than at 23 °C](https://pubmed.ncbi.nlm.nih.gov/11104310/). On a hot day a shower may give some of that back, although a KOM of a few minutes leaves less time to overheat.
 
-Added up, warm rain without wind lands between 2.8 seconds faster and 1.2 seconds slower than a dry day. A tailwind of just 2 m/s, which often arrives with the same front, is worth about 18 seconds. A power meter can separate the suspects: the same watts on the same road, dry and wet, on two calm days.
+Added up, at the same temperature and pressure, rain without wind lands between 1.4 seconds faster and 2.6 seconds slower than a dry day. A tailwind of just 2 m/s, which often arrives with the same front, is worth about 18 seconds. A power meter can separate the suspects: the same watts on the same road, dry and wet, on two calm days.
 
 The bill comes in the corners, and we get to them below.
 
@@ -162,11 +164,11 @@ $$
 \frac{dv}{v} = \frac{F}{F + v\,F'(v)} \cdot \frac{dP}{P}
 $$
 
-On the flat, resistance climbs steeply with speed, so the fraction is small: 10% more power gives about 4% more speed. On a 6% climb resistance is mostly gravity, which does not care about speed, and the same 10% gives almost 8%.
+On the flat, resistance climbs steeply with speed, so the fraction is small: 10% more power gives about 3.5% more speed. On a 6% climb resistance is mostly gravity, which does not care about speed, and the same 10% gives almost 8%.
 
 So a joule is worth about twice as much uphill. Letting an optimiser loose on the example segment turns that into a plan:
 
-![Power, speed and remaining reserve over the segment. The optimised plan holds 300 W on the flat, peaks at 715 W at the foot of the climb and fades to 317 W at the line. It finishes in 3:17.7 against 3:32.0 at constant power.](/images/how-to-take-a-strava-kom/pacing.svg){: width="900" height="608" loading="lazy"}
+![Power, speed and remaining reserve over the segment. The optimised plan holds 300 W on the flat, peaks near 730 W at the foot of the climb and fades to 317 W at the line. It finishes in 3:20.4 against 3:32.0 at constant power.](/images/how-to-take-a-strava-kom/pacing.svg){: width="900" height="608" loading="lazy"}
 {: .wide-chart tabindex="0"}
 
 The plan has three parts:
@@ -175,7 +177,7 @@ The plan has three parts:
 2. **Empty the battery on the climb,** hardest at the bottom.
 3. **Hang on over the top** and arrive with nothing left. Speed left over at the finish line is energy that was spent too late.
 
-Pacing alone is worth 11.6 seconds. The 715 W peak is the mathematical optimum, not a recommendation: the model knows nothing about burning legs. With power capped at a calmer 450 W the plan still saves 8.4 seconds, so the shape matters more than the peak.
+Pacing alone is worth about 11.5 seconds. The peak above 700 W is the mathematical optimum, not a recommendation: the model knows nothing about burning legs. With power capped at a calmer 450 W the plan still saves 8.4 seconds, so the shape matters more than the peak.
 
 Experiments point the same way, with smaller numbers. In [a simulated 16 km time trial](https://research.tees.ac.uk/en/publications/pacing-strategies-during-a-cycling-time-trial-with-simulated-head/) with a headwind out and a tailwind back, seven cyclists left to pace themselves started too fast. Holding constant power made them about 10 seconds quicker, and pushing slightly harder into the wind about 12.
 
@@ -192,9 +194,9 @@ Grip $$a_{lat}$$ is given by the tyres and the road. The radius $$R$$ is a choic
 ![Scale drawing of a 90 degree corner in one 3.5 m lane. Following the middle of the lane gives a radius of 7.8 m and 22 km/h. The outside, apex, outside line gives 15.0 m and 31 km/h, and saves 1.8 seconds.](/images/how-to-take-a-strava-kom/corner.svg){: width="900" height="580" loading="lazy"}
 {: .wide-chart tabindex="0"}
 
-Inside a single lane the radius almost doubles, and the corner speed goes from 22 to 31 km/h at the same lean. That saves 1.8 seconds per corner. Half of it appears *after* the corner, because there is less speed to rebuild.
+Inside a single lane the radius almost doubles, and the corner speed goes from 22 to 31 km/h at the same lean. That saves 1.8 seconds per corner. The gain appears *after* the corner, because there is less speed to rebuild. Before the exit the two lines are even: the wide one needs less braking, but its arc is longer.
 
-Rain takes much of this back. If a wet road lowers the usable grip from 0.5 g to 0.3 g, the same line allows only 24 km/h, and each corner costs another 2.1 seconds. **Two wet corners wipe out everything that warm, windless rain can give.** Paint, manhole covers and wet leaves have far less grip than that. A rainy tailwind day suits a straight segment, and a twisty one is better left for a dry day.
+Rain takes much of this back. If a wet road lowers the usable grip from 0.5 g to 0.3 g, the same line allows only 24 km/h, and each corner costs another 2.1 seconds. **A single wet corner wipes out everything that windless rain can give.** Paint, manhole covers and wet leaves have far less grip than that. A rainy tailwind day suits a straight segment, and a twisty one is better left for a dry day.
 
 The grip values here are cautious assumptions, not measurements. The racing line also only makes sense within our own lane, on a road where the exit is visible.
 
@@ -205,11 +207,11 @@ Published KOMs show the same decisions at work:
 | Segment | The ride | What made the difference |
 |---|---|---|
 | [Inn Lane](https://www.cyclingweekly.com/fitness/strava-koms-just-keep-getting-harder-to-claim-heres-everything-i-did-to-take-two-local-crowns) | about 0.6 km in 0:55 at 707 W | A fast first corner, then all of W′ |
-| [Box Hill, 2024](https://www.cyclingweekly.com/news/shaved-arms-special-tyres-and-an-11-page-plan-how-one-rider-masterminded-his-way-to-stravas-most-popular-kom) | 2.2 km in 4:05 at 518 W | Entry at about 40 km/h, the right wind, very low pressure |
+| [Box Hill, 2024](https://www.cyclingweekly.com/news/shaved-arms-special-tyres-and-an-11-page-plan-how-one-rider-masterminded-his-way-to-stravas-most-popular-kom) | 2.2 km in 4:05 at 518 W | Three lead-out riders, entry at about 40 km/h, very low pressure |
 | [Box Hill, 2025](https://www.bikeradar.com/news/dylan-hicks-box-hill-strava-kom) | 2.29 km in 4:02 at 469 W | Six riders taking turns in the wind |
 | [Afterimage](https://www.cyclingweekly.com/fitness/strava-koms-just-keep-getting-harder-to-claim-heres-everything-i-did-to-take-two-local-crowns) | about 7.7 km in 12:30 at 301 W | A low position |
 
-Box Hill, a 5% climb south of London, makes a good test. In 2025 Dylan Hicks rode it in 4:02 at 469 W, or about 7.5 W per kilogram. With an assumed 7.5 kg of bike and kit, our model gives a solo rider 4:21 at that power. Matching the real time alone would take about 529 W.
+Box Hill, a 5% climb south of London, makes a good test. In 2025 Dylan Hicks rode it in 4:02 at 469 W, or about 7.5 W per kilogram. With an assumed 7.5 kg of bike and kit and a drag area of 0.30 m², our model gives a solo rider 4:21 at that power. Matching the real time alone would take about 529 W.
 
 The missing 60 W have a plausible owner: the teammates in front. The wind on the day and the exact weight are not published, so this is an estimate and not a proof.
 
