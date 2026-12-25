@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 580" width="100%" role="img" aria-label="Scale drawing of a 90 degree corner with two lines through one lane and the speeds they allow." style="max-width:900px;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;background:#fafafa;">
+<defs></defs>
+<rect width="900" height="580" fill="#fafafa"/>
+<text x="450.0" y="36.0" font-size="19" fill="#2b3640" text-anchor="middle" font-weight="700">The same corner, with almost twice the radius</text>
+<path d="M161.2,560 L161.2,330 A100.8,100.8 0 0 1 262,229.2 L510,229.2" fill="none" stroke="#e3e8ec" stroke-width="45.5"/>
+<path d="M184.0,560 L184.0,330 A78.0,78.0 0 0 1 262,252.0 L510,252.0" fill="none" stroke="#93a0aa" stroke-width="1.5"/>
+<path d="M138.5,560 L138.5,330 A123.5,123.5 0 0 1 262,206.5 L510,206.5" fill="none" stroke="#93a0aa" stroke-width="1.5" stroke-dasharray="10 7"/>
+<path d="M161.2,560 L161.2,330 A100.8,100.8 0 0 1 262,229.2 L510,229.2" fill="none" stroke="#C97A12" stroke-width="3"/>
+<path d="M145.0,560 L145.0,408.5 A195.5,195.5 0 0 1 340.5,213.0 L510,213.0" fill="none" stroke="#2F74B8" stroke-width="3"/>
+<circle cx="202.2" cy="270.2" r="6" fill="#2F74B8" stroke="#fafafa" stroke-width="2"></circle>
+<line x1="209.2" y1="277.2" x2="250.0" y2="318.0" stroke="#66727c" stroke-width="1"/>
+<text x="254.0" y="332.0" font-size="13" fill="#2b3640" text-anchor="start" font-weight="400">apex</text>
+<text x="126.5" y="480.0" font-size="12" fill="#66727c" text-anchor="end" font-weight="400">centre line</text>
+<text x="196.0" y="480.0" font-size="12" fill="#66727c" text-anchor="start" font-weight="400">road edge</text>
+<text x="400.0" y="194.5" font-size="12" fill="#66727c" text-anchor="middle" font-weight="400">one 3.5 m lane, drawn to scale</text>
+<text x="560.0" y="92.0" font-size="13" fill="#2b3640" text-anchor="start" font-weight="600">Speed the corner allows</text>
+<text x="560.0" y="112.0" font-size="12" fill="#66727c" text-anchor="start" font-weight="400">at 0.5 g sideways, a 27° lean</text>
+<text x="560.0" y="140.0" font-size="13" fill="#2b3640" text-anchor="start" font-weight="400">middle of the lane, radius 7.8 m</text>
+<path d="M560,150 h135.5 q4,0 4,4 v16 q0,4 -4,4 h-135.5 z" fill="#C97A12"/>
+<text x="707.5" y="168.0" font-size="14" fill="#2b3640" text-anchor="start" font-weight="700">22 km/h</text>
+<text x="560.0" y="216.0" font-size="13" fill="#2b3640" text-anchor="start" font-weight="400">outside, apex, outside, radius 15.0 m</text>
+<path d="M560,226 h190.3 q4,0 4,4 v16 q0,4 -4,4 h-190.3 z" fill="#2F74B8"/>
+<text x="762.3" y="244.0" font-size="14" fill="#2b3640" text-anchor="start" font-weight="700">31 km/h</text>
+<text x="560.0" y="306.0" font-size="17" fill="#2b3640" text-anchor="start" font-weight="700">1.8 s saved in one corner</text>
+<text x="560.0" y="330.0" font-size="13" fill="#2b3640" text-anchor="start" font-weight="400">Counted over the whole approach and exit:</text>
+<text x="560.0" y="348.0" font-size="13" fill="#2b3640" text-anchor="start" font-weight="400">braking from 40 km/h at 0.4 g, then 500 W</text>
+<text x="560.0" y="366.0" font-size="13" fill="#2b3640" text-anchor="start" font-weight="400">back up to speed. The gain comes after the</text>
+<text x="560.0" y="384.0" font-size="13" fill="#2b3640" text-anchor="start" font-weight="400">corner, where there is less speed to rebuild.</text>
+<text x="560.0" y="430.0" font-size="12" fill="#66727c" text-anchor="start" font-weight="400">Both lines keep 0.5 m from the lane edges</text>
+<text x="560.0" y="447.0" font-size="12" fill="#66727c" text-anchor="start" font-weight="400">and never cross the centre line.</text>
+</svg>

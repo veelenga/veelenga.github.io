@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 476" width="100%" role="img" aria-label="Two charts: seconds gained or lost from temperature, pressure, humidity and wet road, and the net effect of rain against the number of corners." style="max-width:900px;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;background:#fafafa;">
+<defs></defs>
+<rect width="900" height="476" fill="#fafafa"/>
+<text x="450.0" y="36.0" font-size="19" fill="#2b3640" text-anchor="middle" font-weight="700">A wet road can help a little, a tailwind helps a lot</text>
+<text x="40.0" y="82.0" font-size="13" fill="#2b3640" text-anchor="start" font-weight="600">Seconds on a flat 2 km at 350 W</text>
+<text x="302.0" y="106.0" font-size="12" fill="#66727c" text-anchor="end" font-weight="400">faster</text>
+<text x="318.0" y="106.0" font-size="12" fill="#66727c" text-anchor="start" font-weight="400">slower</text>
+<text x="40.0" y="133.0" font-size="13" fill="#2b3640" text-anchor="start" font-weight="600">Air 20 °C warmer</text>
+<text x="40.0" y="149.0" font-size="12" fill="#66727c" text-anchor="start" font-weight="400">5 to 25 °C</text>
+<path d="M310,122 h-96.8 q-3,0 -3,3 v14 q0,3 3,3 h96.8 z" fill="#2F74B8"/>
+<text x="203.2" y="137.0" font-size="13" fill="#2b3640" text-anchor="end" font-weight="400">−4.2</text>
+<text x="40.0" y="185.0" font-size="13" fill="#2b3640" text-anchor="start" font-weight="600">Pressure 40 hPa lower</text>
+<text x="40.0" y="201.0" font-size="12" fill="#66727c" text-anchor="start" font-weight="400">1020 to 980 hPa</text>
+<path d="M310,174 h-50.8 q-3,0 -3,3 v14 q0,3 3,3 h50.8 z" fill="#2F74B8"/>
+<text x="249.2" y="189.0" font-size="13" fill="#2b3640" text-anchor="end" font-weight="400">−2.2</text>
+<text x="40.0" y="237.0" font-size="13" fill="#2b3640" text-anchor="start" font-weight="600">Humidity 0 to 100 %</text>
+<text x="40.0" y="253.0" font-size="12" fill="#66727c" text-anchor="start" font-weight="400">at 20 °C</text>
+<path d="M310,226 h-8.8 q-3,0 -3,3 v14 q0,3 3,3 h8.8 z" fill="#2F74B8"/>
+<text x="291.2" y="241.0" font-size="13" fill="#2b3640" text-anchor="end" font-weight="400">−0.5</text>
+<text x="40.0" y="289.0" font-size="13" fill="#2b3640" text-anchor="start" font-weight="600">Damp road</text>
+<text x="40.0" y="305.0" font-size="12" fill="#66727c" text-anchor="start" font-weight="400">tyre drag −17 %, bicycle test</text>
+<path d="M310,278 h-24.8 q-3,0 -3,3 v14 q0,3 3,3 h24.8 z" fill="#2F74B8"/>
+<text x="275.2" y="293.0" font-size="13" fill="#2b3640" text-anchor="end" font-weight="400">−1.2</text>
+<text x="40.0" y="341.0" font-size="13" fill="#2b3640" text-anchor="start" font-weight="600">Water film</text>
+<text x="40.0" y="357.0" font-size="12" fill="#66727c" text-anchor="start" font-weight="400">tyre drag +40 %, car tyres</text>
+<path d="M310,330 h63.9 q3,0 3,3 v14 q0,3 -3,3 h-63.9 z" fill="#C97A12"/>
+<text x="383.9" y="345.0" font-size="13" fill="#2b3640" text-anchor="start" font-weight="400">+2.8</text>
+<line x1="310.0" y1="114.0" x2="310.0" y2="372.0" stroke="#9aa6af" stroke-width="1"/>
+<text x="40.0" y="402.0" font-size="13" fill="#2b3640" text-anchor="start" font-weight="400">Damp air is lighter than dry air, but barely.</text>
+<text x="40.0" y="421.0" font-size="13" fill="#2b3640" text-anchor="start" font-weight="400">Temperature and pressure do the real work.</text>
+<text x="510.0" y="82.0" font-size="13" fill="#2b3640" text-anchor="start" font-weight="600">Rainy day against a dry, calm one, seconds</text>
+<line x1="510.0" y1="352.0" x2="840.0" y2="352.0" stroke="#dfe4e8" stroke-width="1"/>
+<text x="502.0" y="356.0" font-size="12" fill="#66727c" text-anchor="end" font-weight="400">−20</text>
+<line x1="510.0" y1="296.0" x2="840.0" y2="296.0" stroke="#dfe4e8" stroke-width="1"/>
+<text x="502.0" y="300.0" font-size="12" fill="#66727c" text-anchor="end" font-weight="400">−10</text>
+<line x1="510.0" y1="240.0" x2="840.0" y2="240.0" stroke="#9aa6af" stroke-width="1"/>
+<text x="502.0" y="244.0" font-size="12" fill="#66727c" text-anchor="end" font-weight="400">0</text>
+<line x1="510.0" y1="184.0" x2="840.0" y2="184.0" stroke="#dfe4e8" stroke-width="1"/>
+<text x="502.0" y="188.0" font-size="12" fill="#66727c" text-anchor="end" font-weight="400">+10</text>
+<line x1="510.0" y1="128.0" x2="840.0" y2="128.0" stroke="#dfe4e8" stroke-width="1"/>
+<text x="502.0" y="132.0" font-size="12" fill="#66727c" text-anchor="end" font-weight="400">+20</text>
+<text x="510.0" y="372.0" font-size="12" fill="#66727c" text-anchor="middle" font-weight="400">0</text>
+<text x="576.0" y="372.0" font-size="12" fill="#66727c" text-anchor="middle" font-weight="400">2</text>
+<text x="642.0" y="372.0" font-size="12" fill="#66727c" text-anchor="middle" font-weight="400">4</text>
+<text x="708.0" y="372.0" font-size="12" fill="#66727c" text-anchor="middle" font-weight="400">6</text>
+<text x="774.0" y="372.0" font-size="12" fill="#66727c" text-anchor="middle" font-weight="400">8</text>
+<text x="840.0" y="372.0" font-size="12" fill="#66727c" text-anchor="middle" font-weight="400">10</text>
+<text x="675.0" y="394.0" font-size="13" fill="#66727c" text-anchor="middle" font-weight="400">90° corners on the segment</text>
+<path d="M510.0,247.7 L840.0,129.3 L840.0,107.2 L510.0,225.6Z" fill="#C97A12" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" fill-opacity="0.22"/>
+<path d="M510.0,241.2 L840.0,122.8" fill="none" stroke="#C97A12" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M510.0,348.2 L840.0,229.9 L840.0,209.9 L510.0,328.3Z" fill="#2F74B8" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" fill-opacity="0.22"/>
+<path d="M510.0,342.4 L840.0,224.0" fill="none" stroke="#2F74B8" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="590.0" y="158.0" font-size="13" fill="#2b3640" text-anchor="middle" font-weight="600">rain, no wind</text>
+<text x="735.0" y="322.0" font-size="13" fill="#2b3640" text-anchor="middle" font-weight="600">rain, 2 m/s tailwind</text>
+<text x="510.0" y="421.0" font-size="13" fill="#2b3640" text-anchor="start" font-weight="400">Each wet corner costs 2.1 s more than a dry one.</text>
+<text x="450.0" y="456.0" font-size="12" fill="#66727c" text-anchor="middle" font-weight="400">Both days: 20 °C, 1015 hPa. Wet corners at 0.3 g, not 0.5 g; braking at 0.25 g, not 0.4 g. Shaded: tyre drag −17 % to +40 %.</text>
+</svg>
