@@ -108,7 +108,7 @@ One practical detail: forecasts give the wind at 10 metres above the ground. Clo
 
 ### Rain and humid air
 
-Many riders notice good times on rainy days. The air is a natural suspect, because its density depends on the weather:
+Ride long enough and a pattern shows up: a wet road often feels faster. The first suspect is the air, because its density depends on the weather:
 
 $$
 \rho = \frac{p - e}{R_d T} + \frac{e}{R_v T}
@@ -116,11 +116,17 @@ $$
 
 Here $$p$$ is the pressure, $$T$$ the temperature, $$e$$ the pressure of water vapour, and $$R_d$$ and $$R_v$$ the gas constants of dry air and vapour. Humid air feels heavy, but it is lighter than dry air, because a water molecule weighs less than the nitrogen or oxygen it replaces.
 
-![Left: seconds on a flat 2 km. Air 20 °C warmer saves 4.2, pressure 40 hPa lower saves 2.2, humidity from 0 to 100 % saves 0.5, a wet road costs between 0.7 and 2.8. Right: rain without wind loses about 2 seconds more with every corner, rain with a 2 m/s tailwind stays ahead of a dry calm day until about nine corners.](/images/how-to-take-a-kom/rain.svg){: width="900" height="476" loading="lazy"}
+![Left: seconds on a flat 2 km. Air 20 °C warmer saves 4.2, pressure 40 hPa lower saves 2.2, humidity from 0 to 100 % saves 0.5, a damp road saves 1.2 and a film of water costs 2.8. Right: rain without wind loses about 2 seconds more with every corner, rain with a 2 m/s tailwind stays ahead of a dry calm day until about nine corners.](/images/how-to-take-a-kom/rain.svg){: width="900" height="476" loading="lazy"}
 
-The effect is real but tiny: half a second over 2 km between completely dry and fully saturated air. Low pressure and warmth matter more. Water on the road pulls the other way, because the tyres have to push it aside. We found no good measurements for bicycle tyres, so the chart borrows a range of 10% to 40% extra rolling resistance from [a study of car tyres](http://www.hpwizard.com/rolling-resistance-vs-road-wetness.pdf).
+The effect of humidity is real but tiny: half a second over 2 km between completely dry and fully saturated air. Pressure does more, but it takes a big swing. A drop of 10 hPa saves about 0.6 seconds. It also has the wrong timing: pressure is [lowest while the front passes and rises afterwards](https://en.wikipedia.org/wiki/Cold_front), and the air behind the front is cooler and denser. A ride *after* the rain gets little help from the air.
 
-Added up, warm rain without wind is close to a draw: from 0.9 seconds faster to 1.2 seconds slower. Cold rain is slower than a dry day. So when a rainy day does turn out fast, the likely reason is the wind that arrived with the front. A tailwind of just 2 m/s is worth about 18 seconds here.
+The second suspect is the road itself, and here the feeling has some support. Norwegian researchers [rode an instrumented bicycle over wet and dry asphalt](https://www.readkong.com/page/cold-regions-science-and-technology-ntnu-open-3214972) and measured about 17% *less* rolling resistance on the wet surface. Their explanation is that water acts as a lubricant and reduces the tiny slips under the tyre. In our model that is worth 1.2 seconds over 2 km.
+
+Two cautions apply. The test used studded winter tyres near 0 °C, so the number may not carry over to a slick road tyre in summer. And it holds for a damp road, not a flooded one: with car tyres, a film of water [raised rolling resistance by up to 40%](http://www.hpwizard.com/rolling-resistance-vs-road-wetness.pdf), because the tyre has to push the water aside.
+
+The third suspect is the rider. Rain cools, and a cooler body can hold more power: in 30-minute time trials, elite cyclists produced [6.5% less at 32 °C than at 23 °C](https://pubmed.ncbi.nlm.nih.gov/11104310/). On a hot day a shower may give some of that back, although a KOM of a few minutes leaves less time to overheat.
+
+Added up, warm rain without wind lands between 2.8 seconds faster and 1.2 seconds slower than a dry day. A tailwind of just 2 m/s, which often arrives with the same front, is worth about 18 seconds. A power meter can separate the suspects: the same watts on the same road, dry and wet, on two calm days.
 
 The bill comes in the corners, and we get to them below.
 
@@ -180,7 +186,7 @@ Grip $$a_{lat}$$ is given by the tyres and the road. The radius $$R$$ is a choic
 
 Inside a single lane the radius almost doubles, and the corner speed goes from 22 to 31 km/h at the same lean. That saves 1.8 seconds per corner. Half of it appears *after* the corner, because there is less speed to rebuild.
 
-Rain takes much of this back. If a wet road lowers the usable grip from 0.5 g to 0.3 g, the same line allows only 24 km/h, and each corner costs another 2.1 seconds. **One wet corner wipes out everything that warm, windless rain can give.** Paint, manhole covers and wet leaves have far less grip than that. A rainy tailwind day suits a straight segment, and a twisty one is better left for a dry day.
+Rain takes much of this back. If a wet road lowers the usable grip from 0.5 g to 0.3 g, the same line allows only 24 km/h, and each corner costs another 2.1 seconds. **Two wet corners wipe out everything that warm, windless rain can give.** Paint, manhole covers and wet leaves have far less grip than that. A rainy tailwind day suits a straight segment, and a twisty one is better left for a dry day.
 
 The grip values here are cautious assumptions, not measurements. The racing line also only makes sense within our own lane, on a road where the exit is visible.
 
