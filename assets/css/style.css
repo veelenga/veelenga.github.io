@@ -437,6 +437,13 @@ img {
   margin: 1.5rem auto;
 }
 
+/* Long formulas scroll inside their own box on small screens */
+.post__content .katex-display {
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 0.25rem 0;
+}
+
 .post__content a {
   text-decoration: underline;
   text-decoration-color: var(--color-accent-subtle);
