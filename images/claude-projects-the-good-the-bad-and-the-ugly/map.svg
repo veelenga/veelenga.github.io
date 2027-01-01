@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" width="100%" style="max-width:900px;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;background:#fafafa;">
+<defs>
+<marker id="i" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto-start-reverse"><path d="M0,0 L8,4 L0,8 z" fill="#5B6BB5"/></marker>
+<marker id="s" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto-start-reverse"><path d="M0,0 L8,4 L0,8 z" fill="#41525E"/></marker>
+<marker id="r" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto-start-reverse"><path d="M0,0 L8,4 L0,8 z" fill="#B5533C"/></marker>
+<marker id="g" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto-start-reverse"><path d="M0,0 L8,4 L0,8 z" fill="#3F8F6B"/></marker><marker id="a" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto-start-reverse"><path d="M0,0 L8,4 L0,8 z" fill="#B07A1E"/></marker>
+</defs>
+<rect x="150" y="24" width="500" height="400" rx="14" fill="#ffffff" stroke="#c3cbd0" stroke-width="1.8" />
+<text x="172" y="52" text-anchor="start" font-size="16" font-weight="700" fill="#5a6872">One project</text>
+<circle cx="60" cy="176" r="15" fill="#fff" stroke="#41525E" stroke-width="2"/><path d="M34,226 a26,26 0 0 1 52,0 z" fill="#fff" stroke="#41525E" stroke-width="2"/>
+<text x="60" y="250" text-anchor="middle" font-size="15" font-weight="600" fill="#2b3640">We</text>
+<path d="M100,205 H172" fill="none" stroke="#41525E" stroke-width="2" marker-end="url(#s)" marker-start="url(#s)" />
+<rect x="182" y="170" width="140" height="70" rx="10" fill="#ECF0F2" stroke="#41525E" stroke-width="1.8" />
+<text x="252" y="202" text-anchor="middle" font-size="16" font-weight="700" fill="#2b3640">Coordinator</text>
+<text x="252" y="222" text-anchor="middle" font-size="13" font-weight="400" fill="#5a6872">hands out work</text>
+<circle cx="182" cy="170" r="13" fill="#2b3640"/><text x="182" y="175" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">1</text>
+<rect x="424" y="76" width="204" height="236" rx="12" fill="#FFFDF7" stroke="#B07A1E" stroke-width="1.8" stroke-dasharray="7 5"/>
+<text x="526" y="302" text-anchor="middle" font-size="13" font-weight="600" fill="#8a5d12">checks on risky actions</text>
+<rect x="446" y="94" width="160" height="50" rx="8" fill="#EEEEFB" stroke="#5B6BB5" stroke-width="1.8" />
+<text x="526" y="125" text-anchor="middle" font-size="15" font-weight="600" fill="#4a59a3">Form thread</text>
+<rect x="446" y="160" width="160" height="50" rx="8" fill="#EEEEFB" stroke="#5B6BB5" stroke-width="1.8" />
+<text x="526" y="191" text-anchor="middle" font-size="15" font-weight="600" fill="#4a59a3">Docs thread</text>
+<rect x="446" y="226" width="160" height="50" rx="8" fill="#EEEEFB" stroke="#5B6BB5" stroke-width="1.8" />
+<text x="526" y="257" text-anchor="middle" font-size="15" font-weight="600" fill="#4a59a3">Server thread</text>
+<path d="M326,190 L438,122" fill="none" stroke="#5B6BB5" stroke-width="2" marker-end="url(#i)" marker-start="url(#i)" />
+<path d="M326,205 L438,187" fill="none" stroke="#5B6BB5" stroke-width="2" marker-end="url(#i)" marker-start="url(#i)" />
+<path d="M326,220 L438,249" fill="none" stroke="#5B6BB5" stroke-width="2" marker-end="url(#i)" marker-start="url(#i)" />
+<circle cx="424" cy="76" r="13" fill="#2b3640"/><text x="424" y="81" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">7</text>
+<rect x="182" y="76" width="140" height="50" rx="8" fill="#FBF3E2" stroke="#B07A1E" stroke-width="1.8" />
+<text x="252" y="107" text-anchor="middle" font-size="15" font-weight="700" fill="#8a5d12">Routine</text>
+<circle cx="182" cy="76" r="13" fill="#2b3640"/><text x="182" y="81" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">4</text>
+<path d="M326,96 L438,110" fill="none" stroke="#B07A1E" stroke-width="2" marker-end="url(#a)"  />
+<text x="378" y="90" text-anchor="middle" font-size="13" font-weight="400" fill="#8a5d12">starts</text>
+<rect x="182" y="348" width="446" height="54" rx="8" fill="#E9F4EF" stroke="#3F8F6B" stroke-width="1.8" />
+<text x="405" y="381" text-anchor="middle" font-size="15" font-weight="600" fill="#2c6b4f">Instructions for every thread, memory for cloud ones</text>
+<circle cx="182" cy="348" r="13" fill="#2b3640"/><text x="182" y="353" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">2</text>
+<path d="M526,346 V320" fill="none" stroke="#3F8F6B" stroke-width="2" marker-end="url(#g)"  />
+<rect x="726" y="92" width="150" height="64" rx="8" fill="#fff" stroke="#41525E" stroke-width="1.8" />
+<text x="801" y="119" text-anchor="middle" font-size="15" font-weight="700" fill="#2b3640">Pull request</text>
+<text x="801" y="139" text-anchor="middle" font-size="13" font-weight="400" fill="#5a6872">on GitHub</text>
+<circle cx="726" cy="92" r="13" fill="#2b3640"/><text x="726" y="97" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">3</text>
+<path d="M610,119 H716" fill="none" stroke="#41525E" stroke-width="2" marker-end="url(#s)" marker-start="url(#s)" />
+<text x="688" y="108" text-anchor="middle" font-size="13" font-weight="400" fill="#41525E">fixes</text>
+<rect x="726" y="220" width="150" height="64" rx="8" fill="#fff" stroke="#41525E" stroke-width="1.8" />
+<text x="801" y="247" text-anchor="middle" font-size="15" font-weight="700" fill="#2b3640">Our computer</text>
+<text x="801" y="267" text-anchor="middle" font-size="13" font-weight="400" fill="#5a6872">files, tools, VPN</text>
+<circle cx="726" cy="220" r="13" fill="#2b3640"/><text x="726" y="225" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">5</text>
+<path d="M610,251 H716" fill="none" stroke="#41525E" stroke-width="2" marker-end="url(#s)" marker-start="url(#s)" />
+<text x="688" y="240" text-anchor="middle" font-size="13" font-weight="400" fill="#41525E">runs on</text>
+<rect x="182" y="470" width="140" height="56" rx="10" fill="#fff" stroke="#8b98a1" stroke-width="1.8" />
+<text x="252" y="503" text-anchor="middle" font-size="15" font-weight="700" fill="#2b3640">Another project</text>
+<circle cx="182" cy="470" r="13" fill="#2b3640"/><text x="182" y="475" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">6</text>
+<path d="M168,498 H120 V270 H164 V224" fill="none" stroke="none"/><path d="M252,462 V432" fill="none" stroke="#41525E" stroke-width="2" marker-end="url(#s)" marker-start="url(#s)" />
+<text x="268" y="452" text-anchor="start" font-size="13" font-weight="400" fill="#41525E">messages</text>
+<rect x="424" y="470" width="452" height="56" rx="10" fill="#fff" stroke="#B07A1E" stroke-width="1.8" />
+<rect x="560" y="489" width="296" height="18" rx="5" fill="#F3F5F6" stroke="#B07A1E" stroke-width="1.8" />
+<rect x="560" y="489" width="208" height="18" rx="5" fill="#E3B45C" stroke="#B07A1E" stroke-width="1.8" />
+<text x="446" y="503" text-anchor="start" font-size="15" font-weight="700" fill="#8a5d12">Usage limit</text>
+<circle cx="424" cy="470" r="13" fill="#2b3640"/><text x="424" y="475" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">8</text>
+<text x="650" y="462" text-anchor="middle" font-size="13" font-weight="400" fill="#8a5d12">everything above draws on one plan</text>
+</svg>
